@@ -5,6 +5,8 @@
   <img src="https://miro.medium.com/v2/resize:fit:1272/1*ZSVmWGcc1weENb0ShawWxw.gif" width="500">
 </p>
 
+
+
 <h2 align="center">💻 Developer Terminal</h2>
 
 <table>
