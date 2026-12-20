@@ -115,5 +115,7 @@
 <img src="https://komarev.com/ghpvc/?username=kartik-5479&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:00FFA3&height=120&section=footer" />
+
+
 
