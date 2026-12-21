@@ -1,11 +1,9 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Booting+Developer+Profile...;Initializing+AI+Modules...;Loading+StoryScape+AI...;Loading+MealMetric...;Welcome+to+Kartik's+Terminal"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Booting+Developer+Profile...;Initializing+AI+Modules...;Loading+Jod+Sparsh...;Loading+Pulse+Metrics...;Loading+MealMetric...;Welcome+to+Kartik's+Terminal"/>
 </h1>
 <p align="center">
   <img src="https://miro.medium.com/v2/resize:fit:1272/1*ZSVmWGcc1weENb0ShawWxw.gif" width="500">
 </p>
-
-
 
 <h2 align="center">💻 Developer Terminal</h2>
 
@@ -27,28 +25,39 @@
 
 👤 User.......... Kartik
 🐙 GitHub........ kartik-5479
+🌐 Portfolio..... kartik-portfolio-sage.vercel.app
 💻 OS............ Windows 10
 🧠 Kernel........ B.Tech Computer Science
 💡 Languages..... Python
-                 C++
+                 TypeScript
                  JavaScript
-🎨 Frontend...... HTML
-                 CSS
-                 React
+                 C++
+                 SQL
+🎨 Frontend...... React
+                 Next.js
+                 Tailwind CSS
+                 HTML / CSS
 ⚙ Backend....... Flask
                  Streamlit
-🗄 Database...... SQLite
+                 REST APIs
+🗄 Database...... Supabase
+                 SQLite
                  MySQL
-🤖 AI Stack...... OpenCV
+🤖 AI Stack...... Google Gemini
+                 OpenCV
                  TensorFlow
                  Scikit-Learn
                  YOLO
-🚀 Projects...... StoryScape AI
+🚀 Projects...... Jod Sparsh
+                 K&amp;G Log
                  MealMetric
-🎯 Focus......... Artificial Intelligence
+                 Pulse Metrics
+                 StoryScape AI
+                 AI Resume Critic
+🎯 Focus......... AI &amp; Backend Engineering
                  Machine Learning
-                 Computer Vision
-⚡ Status........ Building the Future...
+                 Full-Stack Web Apps
+⚡ Status........ Building &amp; Deploying...
 </pre>
 
 </td>
