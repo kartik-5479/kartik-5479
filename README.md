@@ -70,15 +70,21 @@
 
 ---
 
-# 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| 🧙 StoryScape AI | AI Powered Interactive Visual Novel Engine |
-| 🥗 MealMetric | AI Based Diet & Calorie Tracking System |
-| 🤖 Custom Personality Chatbot | Chat with 10 unique AI personalities and generate AI-powered images |
-| 👁 AI Language Translator | Uses AI and NLP concepts to provide multilingual text translation & speech support |
-| 📚 BookVerse | A modern online book discovery and reading platform |
+## 🚀 Featured Projects
+
+| Project | Description | Live Link |
+| :--- | :--- | :---: |
+| 🌿 **Jod Sparsh** | Full-stack e-commerce & backend application with relational schemas, RESTful APIs, and OTP order tracking | [Live Demo](https://www.jodsparsh.com/) |
+| 📝 **K&G Log** | Structured logging & vlog timeline system with hourly push alerts, normalized SQL tables, and CRUD endpoints | [Live Demo](https://kg-log.vercel.app/) |
+| 🥗 **MealMetric** | AI-based diet, calorie tracking, and BMI calculation web app with meal recommendations and SQLite persistence | [Live Demo](https://meal-metric.vercel.app/) |
+| 🩺 **Pulse Metrics** | AI-powered medical report analysis platform using Google Gemini to extract lab parameters and summarize results | [Live Demo](https://pusle-metrics-kartik.streamlit.app/) |
+| 🧙 **StoryScape AI** | AI-powered interactive visual novel engine | — |
+| 🤖 **Custom Personality Chatbot** | Chat with 10 unique AI personalities and generate AI-powered images | — |
+| 👁️ **AI Language Translator** | Uses AI and NLP concepts to provide multilingual text translation & speech support | — |
+| 📚 **BookVerse** | A modern online book discovery and reading platform | — |
+
+
 
 ---
 
